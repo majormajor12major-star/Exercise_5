@@ -6,7 +6,7 @@ import frc.robot.Lab.Lab;
 
 public class SetUpLab {
     public static void initialize() {
-        Lab.runLab();
+        Lab.Lab();
         runScratchbotCommands();
     }
     public static void runScratchbotCommands(){

@@ -6,9 +6,13 @@ public class Lab {
     public static void Lab()
     
     {
-        
+        String[] Movements = {"moveforward", "turnright", "skip", "moveForward", "moveRight", "MoveBack"};
 
-        String[] movements = {"moveforward", "turnRight", "skip", "moveForward", "moveRight", "moveBack"}; 
+      for (int i = 0; i < Movements.length; i++)
+        {
+            
+
+        }
 
         
         
